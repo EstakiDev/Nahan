@@ -27,4 +27,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "Nahan"
 include(":app")
- 
+include(":core_utils")
+include(":data")
+include(":domain")
